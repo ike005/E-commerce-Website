@@ -1,0 +1,188 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "shortDescription": "Bluetooth over-ear headphones with noise cancellation.",
+    "price": 89.99,
+    "image": "https://example.com/images/headphones.jpg",
+    "category": "Electronics",
+    "details": {
+      "description": "High-quality Bluetooth headphones with over-ear design, active noise cancellation, 20 hours battery life, and built-in microphone for calls.",
+      "specifications": {
+        "batteryLife": "20 hours",
+        "connectivity": "Bluetooth 5.0",
+        "weight": "250g",
+        "color": "Black"
+      },
+      "stock": 50,
+      "ratings": 4.5,
+      "reviews": [
+        {
+          "user": "Alice",
+          "comment": "Great sound quality!",
+          "rating": 5
+        },
+        {
+          "user": "Bob",
+          "comment": "Comfortable, but a bit pricey.",
+          "rating": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "shortDescription": "Fitness tracking smartwatch with heart rate monitor.",
+    "price": 129.99,
+    "image": "https://example.com/images/smartwatch.jpg",
+    "category": "Electronics",
+    "details": {
+      "description": "Fitness smartwatch with heart rate monitor, sleep tracking, GPS, and customizable watch faces.",
+      "specifications": {
+        "batteryLife": "7 days",
+        "connectivity": "Bluetooth 5.0",
+        "weight": "50g",
+        "waterResistance": "50m"
+      },
+      "stock": 35,
+      "ratings": 4.2,
+      "reviews": [
+        {
+          "user": "Charlie",
+          "comment": "Perfect for workouts!",
+          "rating": 4
+        },
+        {
+          "user": "Dana",
+          "comment": "Stylish and functional.",
+          "rating": 5
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "name": "Gaming Mouse",
+    "shortDescription": "High precision RGB gaming mouse with 6 programmable buttons.",
+    "price": 39.99,
+    "image": "https://example.com/images/mouse.jpg",
+    "category": "Accessories",
+    "details": {
+      "description": "Ergonomic gaming mouse with customizable RGB lighting, 6 programmable buttons, and adjustable DPI up to 16000.",
+      "specifications": {
+        "dpi": "16000",
+        "buttons": 6,
+        "weight": "120g",
+        "connection": "Wired"
+      },
+      "stock": 80,
+      "ratings": 4.6,
+      "reviews": [
+        {
+          "user": "Eve",
+          "comment": "Perfect for gaming sessions.",
+          "rating": 5
+        },
+        {
+          "user": "Frank",
+          "comment": "Lightweight and responsive.",
+          "rating": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "name": "Backpack",
+    "shortDescription": "Water-resistant laptop backpack with multiple compartments.",
+    "price": 49.99,
+    "image": "https://example.com/images/backpack.jpg",
+    "category": "Bags",
+    "details": {
+      "description": "Durable laptop backpack with water-resistant material, multiple compartments, and ergonomic straps for comfort.",
+      "specifications": {
+        "material": "Nylon",
+        "capacity": "20L",
+        "weight": "800g",
+        "color": "Gray"
+      },
+      "stock": 40,
+      "ratings": 4.3,
+      "reviews": [
+        {
+          "user": "Grace",
+          "comment": "Lots of space and very comfortable.",
+          "rating": 5
+        },
+        {
+          "user": "Hank",
+          "comment": "Good quality for the price.",
+          "rating": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "name": "Mechanical Keyboard",
+    "shortDescription": "RGB mechanical keyboard with blue switches.",
+    "price": 59.99,
+    "image": "https://example.com/images/keyboard.jpg",
+    "category": "Accessories",
+    "details": {
+      "description": "RGB mechanical keyboard with tactile blue switches, anti-ghosting keys, and customizable lighting effects.",
+      "specifications": {
+        "switchType": "Blue",
+        "keys": 104,
+        "connection": "Wired USB",
+        "weight": "900g"
+      },
+      "stock": 60,
+      "ratings": 4.4,
+      "reviews": [
+        {
+          "user": "Ivy",
+          "comment": "Typing feels amazing!",
+          "rating": 5
+        },
+        {
+          "user": "Jack",
+          "comment": "Great keyboard for gaming.",
+          "rating": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "name": "Running Shoes",
+    "shortDescription": "Lightweight breathable running shoes for everyday exercise.",
+    "price": 74.99,
+    "image": "https://example.com/images/shoes.jpg",
+    "category": "Clothing",
+    "details": {
+      "description": "Comfortable running shoes with breathable mesh, cushioned sole, and lightweight design for daily exercise.",
+      "specifications": {
+        "sizeRange": "6-12",
+        "material": "Mesh and rubber",
+        "weight": "300g",
+        "color": "Blue"
+      },
+      "stock": 70,
+      "ratings": 4.5,
+      "reviews": [
+        {
+          "user": "Kim",
+          "comment": "Very comfortable for running.",
+          "rating": 5
+        },
+        {
+          "user": "Leo",
+          "comment": "Good grip and lightweight.",
+          "rating": 4
+        }
+      ]
+    }
+  }
+]
